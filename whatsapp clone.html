@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsApp Offline Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand-bar">
+        <div class="brand-logo">WA</div>
+        <div>
+          <h1>WhatsApp Clone</h1>
+          <p>Offline interactive chat</p>
+        </div>
+      </div>
+
+      <div class="search-panel">
+        <span class="icon search-icon">🔎</span>
+        <input id="chatSearch" type="search" placeholder="Search chats" />
+      </div>
+
+      <div class="chat-list" id="chatList"></div>
+    </aside>
+
+    <main class="chat-window">
+      <header class="chat-header">
+        <div class="header-left">
+          <div class="avatar online">A</div>
+          <div>
+            <div class="chat-name" id="activeChatName">Select a chat</div>
+            <div class="chat-status" id="activeChatStatus">Tap a contact to start chatting</div>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="icon-button pulse" title="Voice call">📞</button>
+          <button class="icon-button pulse" title="Video call">🎥</button>
+          <button class="icon-button pulse" title="More options">⋮</button>
+        </div>
+      </header>
+
+      <section class="chat-body" id="chatBody">
+        <div class="chat-start">
+          <h2>Welcome to the offline WhatsApp clone</h2>
+          <p>Send texts, photos, videos, and GIFs while staying entirely local.</p>
+        </div>
+      </section>
+
+      <footer class="chat-input-panel">
+        <div class="attachment-controls">
+          <label class="nav-icon" title="Send photo or GIF">
+            📷
+            <input id="attachmentInput" type="file" accept="image/*,video/*" hidden />
+          </label>
+          <button id="emojiButton" class="nav-icon" title="Add emoji">😊</button>
+        </div>
+        <div class="input-group">
+          <textarea id="messageInput" placeholder="Type a message"></textarea>
+          <button id="sendButton" class="send-button" title="Send message">➤</button>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <template id="chatCardTemplate">
+    <article class="chat-card">
+      <div class="avatar small"></div>
+      <div class="chat-meta">
+        <div class="chat-title-row">
+          <span class="chat-title"></span>
+          <span class="chat-time"></span>
+        </div>
+        <div class="chat-snippet"></div>
+      </div>
+      <span class="unread-badge"></span>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
